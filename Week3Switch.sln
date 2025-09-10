@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Week3Switch", "Week3Switch\Week3Switch.csproj", "{07833625-DF32-48D6-A453-D37AE2356D2F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Week3RemainderOperator", "Week3RemainderOperator\Week3RemainderOperator.csproj", "{9324FDAC-F2D3-46E3-9440-3C95D2543C0A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{07833625-DF32-48D6-A453-D37AE2356D2F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{07833625-DF32-48D6-A453-D37AE2356D2F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{07833625-DF32-48D6-A453-D37AE2356D2F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{07833625-DF32-48D6-A453-D37AE2356D2F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9324FDAC-F2D3-46E3-9440-3C95D2543C0A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9324FDAC-F2D3-46E3-9440-3C95D2543C0A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9324FDAC-F2D3-46E3-9440-3C95D2543C0A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9324FDAC-F2D3-46E3-9440-3C95D2543C0A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C63A6CF8-F38B-4D5B-BBAF-F38A89109A44}
+	EndGlobalSection
+EndGlobal
